@@ -1,0 +1,8 @@
+class Config:
+    DEFAULT_TICKER = "AAPL"
+    DEFAULT_INTERVAL = "5m"
+    DEFAULT_PERIOD = "5d"
+    EMA_FAST = 9
+    EMA_SLOW = 20
+    RSI_PERIOD = 14
+    ATR_PERIOD = 14
